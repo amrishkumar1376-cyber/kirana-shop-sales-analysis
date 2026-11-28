@@ -1,10 +1,10 @@
-#Kirana Shop Sales Data Analysis
+# Kirana Shop Sales Data Analysis
 
-##Project Overview
+## Project Overview
 
 This project analyzes simulated sales data of a Kirana Shop to understand sales performance, product trends, and customer purchasing behavior.
 
-##Project Objectives
+## Project Objectives
 
 - Analyze total sales and revenue.
 - Identify top-selling products.
@@ -12,7 +12,7 @@ This project analyzes simulated sales data of a Kirana Shop to understand sales 
 - Analyze customer purchasing patterns.
 - Generate business insights.
 
-##Tools & Technologies
+## Tools & Technologies
 
 - Microsoft Excel
 - Python
@@ -22,7 +22,7 @@ This project analyzes simulated sales data of a Kirana Shop to understand sales 
 - Seaborn
 - SQL
 
-##Dataset Information
+## Dataset Information
 
 - Sample sales dataset
 - 1,648 sales records
@@ -32,11 +32,11 @@ This project analyzes simulated sales data of a Kirana Shop to understand sales 
 
 Note: This is simulated sample data created for educational and portfolio purposes. It does not represent verified business transactions.
 
-##Project Status
+## Project Status
 
 In Progress
 
-##Author
+## Author
 
 Amrish Kumar
 
